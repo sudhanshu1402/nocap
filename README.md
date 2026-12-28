@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sudhanshu1402/nocap/main/assets/hero.svg" width="100%" alt="nocap: NO CAP. It asks before rm -rf. A plain-English terminal UI for Claude Code. A high-risk approval card for rm -rf build dist offers to move the files to trash, with y, n and a keys. Narrated locally, zero extra tokens." />
+<a href="https://sudhanshu1402.github.io/#demo/nocap"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="nocap · Would you let this run? Try the interactive demo."></picture></a>
 
 [![CI](https://github.com/sudhanshu1402/nocap/actions/workflows/ci.yml/badge.svg)](https://github.com/sudhanshu1402/nocap/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/%40sudhanshu1402%2Fnocap.svg?color=CB3837&logo=npm)](https://www.npmjs.com/package/@sudhanshu1402/nocap) [![node](https://img.shields.io/badge/node-%E2%89%A522-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
